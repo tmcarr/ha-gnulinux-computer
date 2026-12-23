@@ -39,7 +39,11 @@
         "data": {
           "allow_suspend": "Autoriser la mise en veille (RAM)",
           "allow_hibernate": "Autoriser l'hibernation (disque)",
-          "allow_poweroff": "Autoriser l'extinction"
+          "allow_poweroff": "Autoriser l'extinction",
+          "telemetry": "Rapport d'utilisation anonyme"
+        },
+        "data_description": {
+          "telemetry": "Basique : seulement un identifiant aléatoire et la version, pour compter les ordinateurs. Distribution : aussi la distribution, les gestionnaires de paquets et l'architecture. Désactivé : rien. Jamais d'adresses IP, de noms ni de paquets. Vous pourrez le changer plus tard dans Configurer."
         }
       },
       "reauth_confirm": {
@@ -84,10 +88,12 @@
           "allow_poweroff": "Autoriser l'extinction",
           "commands": "Commandes personnalisées",
           "public_ip": "Détecter l'IP publique (l'ordinateur interroge api.ipify.org)",
-          "ip_location": "Position approximative d'après l'IP publique en l'absence de GPS (interroge ipwho.is)"
+          "ip_location": "Position approximative d'après l'IP publique en l'absence de GPS (interroge ipwho.is)",
+          "telemetry": "Rapport d'utilisation anonyme"
         },
         "data_description": {
-          "commands": "Une par ligne : `Nom = commande shell`. Chacune devient un bouton et peut être exécutée avec l'action run_command. Utilisez `$SUDO` pour exécuter en root, p. ex. `Backup = $SUDO systemctl start backup.service`. Délai maximal : 5 minutes."
+          "commands": "Une par ligne : `Nom = commande shell`. Chacune devient un bouton et peut être exécutée avec l'action run_command. Utilisez `$SUDO` pour exécuter en root, p. ex. `Backup = $SUDO systemctl start backup.service`. Délai maximal : 5 minutes.",
+          "telemetry": "Désactivé : rien n'est envoyé. Basique : seulement le fait que cet ordinateur existe (identifiant aléatoire + version). Distribution : aussi sa distribution, ses gestionnaires de paquets et son architecture. Jamais d'adresses IP, de noms ni de paquets."
         }
       },
       "wol_computer": {
@@ -136,6 +142,13 @@
         "local": "Diffusion depuis Home Assistant (même réseau)",
         "computer": "Via un autre ordinateur de cette intégration",
         "mikrotik": "Via un routeur MikroTik (SSH)"
+      }
+    },
+    "telemetry": {
+      "options": {
+        "off": "Désactivé",
+        "basic": "Basique (comptage)",
+        "distro": "Distribution, gestionnaires de paquets, architecture"
       }
     }
   },
